@@ -2,14 +2,18 @@
 
 namespace esphome::tessera_test {
 
+using tessera::Font;
+namespace ui = tessera::ui;
+
 class TitleTile : public tessera::Tile {
  public:
   void create(const tessera::TileContext &c) override {
-    title_ = tessera::ui::label(c.parent, tessera::Font::TITLE, tessera::theme::INK);
-    lv_obj_set_size(title_, c.width, tessera::ui::line_height(tessera::Font::TITLE));
-    lv_obj_set_pos(title_, 0, (c.height - tessera::ui::line_height(tessera::Font::TITLE)) / 2);
+    title_ = ui::label(c.parent, Font::TITLE, theme::INK);
+    const int title_height = ui::line_height(Font::TITLE);
+    lv_obj_set_size(title_, c.width, title_height);
+    lv_obj_set_pos(title_, 0, (c.height - title_height) / 2);
     lv_obj_set_style_text_align(title_, LV_TEXT_ALIGN_CENTER, 0);
-    tessera::ui::set_text(title_, "Tessera Test");
+    ui::set_text(title_, "Tessera Test");
   }
 
  private:
