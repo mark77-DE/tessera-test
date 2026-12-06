@@ -1,0 +1,17 @@
+id: tessera_test
+version: 0.1.0
+api: "0.28"
+icon: text
+maintainer: mark77-DE
+license: MIT
+stage: beta
+topics: [tech]
+boards: [jc8012p4a1, jc8012p4a1v2, jc8012p4a1v3, waveshare101, waveshare101v3]
+flash_kb: 2
+
+tiles:
+  - id: title
+    name: tile_title
+    icon: text
+    sizes: { min: 1x1, max: 1x1, full: true }
+    memory: 500
