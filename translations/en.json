@@ -1,0 +1,9 @@
+{
+  "_meta": { "name": "English" },
+  "screen": {},
+  "app": {
+    "name": "Tessera Test",
+    "summary": "A minimal plugin that displays only one title.",
+    "tile_title": "Title"
+  }
+}
