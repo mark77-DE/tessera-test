@@ -4,6 +4,7 @@ A deliberately minimal Tessera plugin for diagnosing the preview validator. It r
 
 There are no cards, icons, controls, backgrounds, data requests or other UI elements.
 
-## Setup
+## Set up
 
-1. just to sattisfy validation run.
+1. Add this repository as a Tessera plugin source.
+2. Install the plugin and open the Tessera Test page.
