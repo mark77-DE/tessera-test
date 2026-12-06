@@ -1,5 +1,5 @@
 id: tessera_test
-version: 0.1.0
+version: 0.1.1
 api: "0.28"
 icon: text
 maintainer: mark77-DE
@@ -15,3 +15,6 @@ tiles:
     icon: text
     sizes: { min: 1x1, max: 1x1, full: true }
     memory: 500
+
+cards:
+  - { id: detail, name: card_detail }
